@@ -1,0 +1,1 @@
+Material Cookie Clicker · [Repository](https://github.com/Ding-Ding-Projects/material-cookie-clicker) · [Docs site](https://ding-ding-projects.github.io/material-cookie-clicker/) · [Completeness inventory](https://github.com/Ding-Ding-Projects/material-cookie-clicker/blob/main/docs/completeness.md) — the authoritative source of truth for what is verified versus pending.
